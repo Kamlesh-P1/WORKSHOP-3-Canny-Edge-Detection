@@ -13,7 +13,7 @@ To detect the edges in an image using the Canny Edge Detection technique with Op
 - Jupyter Notebook / Anaconda
 - OpenCV library
 - Matplotlib library
-- Input image (my photo.jpeg)
+- Input image (1.jpeg)
 
 ## Explanation
 
@@ -40,7 +40,7 @@ import matplotlib.pyplot as plt
 ~~~
 ## Step 2: Read the Input Image
 ~~~python
-img = cv2.imread('my photo.jpeg', cv2.IMREAD_GRAYSCALE)
+img = cv2.imread('1.jpeg', cv2.IMREAD_GRAYSCALE)
 ~~~
 ## Step 3: Apply Gaussian Blur
 
